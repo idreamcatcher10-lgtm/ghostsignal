@@ -1,0 +1,16 @@
+{
+  "version": "v1",
+  "hooks": [
+    {
+      "name": "Verify GhostSignal tests on agent stop",
+      "description": "Run GhostSignal's established automated checks when a Kiro IDE agent finishes a turn. This hook is configured; run it inside Kiro to validate its execution.",
+      "trigger": "Stop",
+      "enabled": true,
+      "action": {
+        "type": "command",
+        "command": "npm test"
+      },
+      "timeout": 120
+    }
+  ]
+}
