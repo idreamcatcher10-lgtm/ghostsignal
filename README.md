@@ -96,16 +96,17 @@ Run `npm test`. Unit coverage includes roundtrip serialization with Vietnamese U
 
 ## 👻 Kiroween 2026 status — read before submitting
 
-Category: **Resurrection** (reimagines the classic pager). The repo includes **prepared** `.kiro/specs/` and `.kiro/steering/` documents to make later Kiro work straightforward. These are **planning drafts, not proof of completed Kiro implementation**. The project still needs a genuinely implemented and documented Kiro development phase to meet Kiroween 2026 requirements.
+Category: **Resurrection** (reimagines the classic pager). The entrant reports having used Kiro alongside other development tools. The repository contains `.kiro/specs/`, `.kiro/steering/`, and a configured `.kiro/hooks/` test hook. The existing planning drafts and newly configured hook do not independently establish which code changes were Kiro-assisted or that the hook executed; report actual workflow details accurately.
 
-Before submitting, the entrant must genuinely use Kiro to review/implement meaningful improvements and tests, preserve actual Kiro-generated specs/changes/hooks as appropriate, accurately disclose its use, create a public GitHub repository, deploy the app, perform real device tests, and record an actual YouTube demo under three minutes. Details: `docs/KIRO_HANDOFF.md` and `docs/DEVPOST_CHECKLIST.md`.
+The repository and HTTPS site are deployed, and 10 automated tests passed on 2026-12-03. Before submitting, the entrant must accurately describe how Kiro was actually used, verify the offline/camera workflow on physical devices, and publish a real YouTube demo. See `docs/SUBMISSION_READINESS_2026.md`, `.kiro/specs/ghostsignal/verification.md`, and `docs/DEVPOST_CHECKLIST.md`.
 
 ## 📂 Layout
 
 ```text
 ├── .kiro/
-│   ├── specs/ghostsignal/   # Prepared handoff spec; not yet executed by Kiro
-│   └── steering/            # Prepared project guidance
+│   ├── specs/ghostsignal/   # Specs, tasks and verification criteria
+│   ├── steering/            # Project guidance
+│   └── hooks/               # Configured automated test hook
 ├── src/                    # TypeScript, CSS
 ├── assets/                 # Local app icons
 ├── vendor/qr/              # Locally copied QR generator + notices
